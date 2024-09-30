@@ -21,7 +21,7 @@ JAVA_HOME=/usr/lib/jvm/default
 export PATH=$PATH:$JAVA_HOME/bin
 ```
 ...zudem ist es wichtig, sofern du noch andere Versionen von Java installiert hast, jdk11-openjdk als Standard Environment zu setzen. Das können wir mit dem helfer-script:
-`archlinux-java set jdk11-openjdk` 
+`archlinux-java set java-11-openjdk` 
 
 Damit wird jede shell die wir öffnen wissen wo JAVA zu finden ist.
 Um zu schauen ob es bis jetzt geklappt hat kannst du in einer belibigen shell/Konsole `Java` eingeben und schauen ob du eine Antwort bekommst.
