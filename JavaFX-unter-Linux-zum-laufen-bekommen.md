@@ -27,7 +27,7 @@ Damit wird jede shell die wir öffnen wissen wo JAVA zu finden ist.
 Um zu schauen ob es bis jetzt geklappt hat kannst du in einer belibigen shell/Konsole `Java` eingeben und schauen ob du eine Antwort bekommst.
  
 ## JavaFX installieren
-Um JavaFX zum laufen zu bekommen müssen wir es zuerst [Herunterladen](https://download2.gluonhq.com/openjfx/23/openjfx-23_linux-x64_bin-sdk.zip).
+Um JavaFX zum laufen zu bekommen müssen wir es zuerst [Herunterladen](https://download2.gluonhq.com/openjfx/17.0.12/openjfx-17.0.12_linux-x64_bin-sdk.zip).
 Diese musst du dann entpacken und an einen geeigneten Ort legen.
 Ich persönlich empfehle solche Bibliotheken dort hin zu packen wo auch Java sich befindet:
 `/usr/lib/jvm/`
